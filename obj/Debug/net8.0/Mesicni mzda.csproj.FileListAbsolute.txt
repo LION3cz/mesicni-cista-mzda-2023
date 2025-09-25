@@ -1,0 +1,14 @@
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\bin\Debug\net8.0\Mesicni mzda.exe
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\bin\Debug\net8.0\Mesicni mzda.deps.json
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\bin\Debug\net8.0\Mesicni mzda.runtimeconfig.json
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\bin\Debug\net8.0\Mesicni mzda.dll
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\bin\Debug\net8.0\Mesicni mzda.pdb
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.AssemblyInfoInputs.cache
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.AssemblyInfo.cs
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.csproj.CoreCompileInputs.cache
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.dll
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\refint\Mesicni mzda.dll
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.pdb
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\Mesicni mzda.genruntimeconfig.cache
+C:\Users\uih54627\Downloads\Úkoly\Mesicni mzda\obj\Debug\net8.0\ref\Mesicni mzda.dll
